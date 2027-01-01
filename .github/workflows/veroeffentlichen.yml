@@ -1,0 +1,39 @@
+# Stellt das Pack von main für alle online (GitHub Pages):
+# https://trollfaust.github.io/js-modpack/pack.toml
+name: Veröffentlichen
+
+on:
+  # Montags, damit Spieler und Server fast gleichzeitig umsteigen. Der Server holt das Pack kurz vor 6:00.
+  # Die Uhrzeit ist UTC, bei uns also 3:30 im Winter und 4:30 im Sommer
+  schedule:
+    - cron: "30 2 * * 1"
+  # Knopf „Run workflow“ auf GitHub, um sofort zu veröffentlichen.
+  # Danach auf dem Server das Update-Skript starten und den Server neu starten
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veroeffentlichen
+
+jobs:
+  veroeffentlichen:
+    name: Pack veröffentlichen
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}pack.toml
+    steps:
+      - uses: actions/checkout@v7
+      - name: Dateien prüfen und zusammenstellen
+        run: python3 .github/pruefen.py --kopieren _site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v5
