@@ -1,0 +1,9 @@
+# Texte für die Mod-Liste auf der Webseite. Links der Name der Datei in mods/, ohne .pw.toml
+# Die Texte der optionalen Mods stehen direkt beim Mod (description), packwiz zeigt sie auch beim Ankreuzen.
+# Mods ohne Text stehen auf der Webseite gesammelt bei „Bibliotheken“
+ferrite-core = "Minecraft braucht weniger RAM"
+lithium = "Das Spiel läuft flüssiger, zum Beispiel bei vielen Mobs"
+modmenu = "Zeigt alle Mods und ihre Einstellungen im Menü"
+server-resource-pack-checker = "Lädt das Resourcepack vom Server nur neu, wenn es sich geändert hat"
+simple-voice-chat = "Sprich im Spiel mit anderen in deiner Nähe"
+sodium = "Deutlich mehr FPS"

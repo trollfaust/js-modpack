@@ -1,0 +1,53 @@
+/* Nur für die Modpack-Seiten. stil.css, thema.js, Schriften und Logo sind dieselben wie in js-resourcepack/website */
+html { scroll-behavior: smooth; }
+main > :last-child { padding-bottom: 64px; }
+.anleitung > h2:first-child { margin-top: 36px; }
+.menue { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+.menue a[aria-current] { font-weight: 700; text-decoration-thickness: 3px; }
+.absatz { margin-top: 14px; }
+.anleitung section { scroll-margin-top: 20px; }
+
+/* Modpack-Seite: Listen mit Linien, links der Name und rechts die Erklärung */
+.abschnitt { padding-top: 44px; scroll-margin-top: 0; }
+.abschnitt h2 { font-size: 34px; margin-bottom: 20px; }
+.abschnitt h3 { font-size: 26px; }
+.einleitung { max-width: 76ch; margin-bottom: 24px; }
+.gruppen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.gruppen .kasten { margin: 0; padding: 26px 30px 16px; }
+.gruppen .kasten > p { color: var(--leise); }
+.mods { margin-top: 14px; }
+.mods > div, .wissen > div { display: grid; border-top: 2px solid color-mix(in srgb, var(--text) 14%, transparent); }
+.mods > div { grid-template-columns: 168px minmax(0, 1fr); gap: 2px 20px; padding: 12px 0; font-size: 17px; line-height: 1.4; }
+.mods dt { font-weight: 700; }
+.abschnitt dd { margin: 0; }
+.wissen > div { grid-template-columns: 260px minmax(0, 66ch); gap: 6px 32px; padding: 20px 0; }
+.wissen dt { font: 400 26px/1.15 "Pixelify Sans", sans-serif; }
+.wissen dd p { margin-top: 8px; }
+
+.klein { color: var(--leise); margin-top: 18px; }
+
+.warnung { background: #b3261e; color: #fff; padding: 24px 28px; margin-top: 34px; }
+.anleitung .warnung h2 { font-size: clamp(26px, 4vw, 34px); margin: 0 0 12px; }
+
+.anleitung .name { background: var(--blau); color: #fff; }
+.anleitung .name:hover { background: #125285; }
+.anleitung .name:focus-visible { outline: 0; background: var(--text); color: var(--grund); }
+.anleitung .laden { display: inline-block; margin-bottom: 22px; }
+.absatz .laden { margin: 12px 0 0; }
+.befehl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; background: var(--kasten); padding: 14px 16px; margin-top: 12px; }
+.befehl code { flex: 1 1 280px; min-width: 0; font-size: 15px; overflow-wrap: anywhere; }
+.befehl .kopieren { font-size: 18px; padding: 11px 16px; }
+
+@media (max-width: 900px) {
+  .gruppen { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .mods > div, .wissen > div { grid-template-columns: 1fr; }
+  .gruppen .kasten { padding: 22px 20px 10px; }
+  .menue { order: 1; width: 100%; }
+}
+@media (max-width: 520px) {
+  .warnung { padding: 20px; }
+  .anleitung li { grid-template-columns: 44px minmax(0, 1fr); gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

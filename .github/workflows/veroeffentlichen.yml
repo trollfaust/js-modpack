@@ -1,5 +1,6 @@
 # Stellt das Pack von main für alle online (GitHub Pages):
 # https://trollfaust.github.io/js-modpack/pack.toml
+# Dazu die Startpakete und die Webseite für die Spieler: https://trollfaust.github.io/js-modpack/
 name: Veröffentlichen
 
 on:
@@ -31,6 +32,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Dateien prüfen und zusammenstellen
         run: python3 .github/pruefen.py --kopieren _site
+      - name: Startpakete und Webseite bauen
+        run: python3 .github/startpakete.py _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
