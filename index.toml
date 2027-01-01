@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "cabd2394339e87983ead08ca9719a3abb99d2d34ea54e3a464c1fe23950996af"
+hash = "82be0fd14d948fc1a039788ea2203ffd63f3f4fe2d7e8e6dd789cff3e1c2448b"
 metafile = true
 
 [[files]]
@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
+hash = "9aa582fd2b36cd328bc3d7c66b768fce6840048964221d43296730ec08484278"
 metafile = true
 
 [[files]]
