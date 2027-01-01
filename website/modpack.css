@@ -24,6 +24,8 @@ main > :last-child { padding-bottom: 64px; }
 .wissen dt { font: 400 26px/1.15 "Pixelify Sans", sans-serif; }
 .wissen dd p { margin-top: 8px; }
 
+.empfehlung h3 { font-size: 26px; margin-bottom: 8px; }
+.empfehlung p + p { margin-top: 8px; }
 .klein { color: var(--leise); margin-top: 18px; }
 
 .warnung { background: #b3261e; color: #fff; padding: 24px 28px; margin-top: 34px; }
