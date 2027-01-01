@@ -1,0 +1,18 @@
+name = "Extreme sound muffler"
+filename = "ExtremeSoundMuffler-4.08_Fabric-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5IIKsxiL/versions/OfIDDUxQ/ExtremeSoundMuffler-4.08_Fabric-26.4.jar"
+hash-format = "sha512"
+hash = "b6da00abfa9a8b265c2a351c0ae13904d9b87475ef39eb09ade44c9b3767fb63edb77d20266cb57e7fa793b633382cf71aa959f818faa7c0d1404272c4915dc2"
+
+[update]
+[update.modrinth]
+mod-id = "5IIKsxiL"
+version = "OfIDDUxQ"
+
+[option]
+optional = true
+default = false
+description = "Einzelne Geräusche leiser stellen oder ausschalten"

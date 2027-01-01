@@ -1,0 +1,4 @@
+# Diese Dateien gehören zum Repo, aber nicht ins Modpack der Spieler
+/README.md
+/CLAUDE.md
+/.github/**
