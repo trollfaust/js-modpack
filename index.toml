@@ -21,6 +21,11 @@ hash = "370a4ec31dd826547c24e75d0ca34e6560f02a90593082e04f016c3b70652320"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "3da3baa671b456a681586fe6f4ea33cc055893be64ae38d9af88c652812f0bdb"
+metafile = true
+
+[[files]]
 file = "mods/enhanced-groups.pw.toml"
 hash = "3399d67bcb2f8d8996ae0ff44445230ccec99014ecc778c5676a6928a620a7b6"
 metafile = true
