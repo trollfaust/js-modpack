@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "82be0fd14d948fc1a039788ea2203ffd63f3f4fe2d7e8e6dd789cff3e1c2448b"
+hash = "cabd2394339e87983ead08ca9719a3abb99d2d34ea54e3a464c1fe23950996af"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "2a2bd9495db23380be540cbbcd3b05346b4f65c169f08bdaad8af8f4d6077d1e"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
 metafile = true
 
 [[files]]
