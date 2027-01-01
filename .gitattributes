@@ -1,0 +1,2 @@
+# Git soll Zeilenenden nie umwandeln, sonst stimmen die Prüfsummen von packwiz nicht
+* -text

@@ -1,0 +1,13 @@
+name = "Better Server Packs (Fabric)"
+filename = "BetterServerPacksFabric-1.2.4+26.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/PmZAv6IA/versions/GLORYNJ6/BetterServerPacksFabric-1.2.4%2B26.4.jar"
+hash-format = "sha512"
+hash = "01dc641a45081fbd59efaef6dcafe2786875e5a2d0a27756e406195c44a1033c06357538839eaa2568174495716baef61244f3e202fa444317937c349e59abcd"
+
+[update]
+[update.modrinth]
+mod-id = "PmZAv6IA"
+version = "GLORYNJ6"

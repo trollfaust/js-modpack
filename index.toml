@@ -1,0 +1,116 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/armor-poser.pw.toml"
+hash = "fc0a582e494968a7189faed7a951e453d4f0038227891c62a666eadd032b746f"
+metafile = true
+
+[[files]]
+file = "mods/audioplayer.pw.toml"
+hash = "f383030825b960ca3c623329388b09a028a9a83d921ddf52e726059a3282dad6"
+metafile = true
+
+[[files]]
+file = "mods/better-server-packs-fabric.pw.toml"
+hash = "840f499fc003a8b33b96677ab812eb3bb25adccf07a1bf4122e44eb8bf84b914"
+metafile = true
+
+[[files]]
+file = "mods/carpet.pw.toml"
+hash = "370a4ec31dd826547c24e75d0ca34e6560f02a90593082e04f016c3b70652320"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "3da3baa671b456a681586fe6f4ea33cc055893be64ae38d9af88c652812f0bdb"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-groups.pw.toml"
+hash = "3399d67bcb2f8d8996ae0ff44445230ccec99014ecc778c5676a6928a620a7b6"
+metafile = true
+
+[[files]]
+file = "mods/extreme_sound_muffler.pw.toml"
+hash = "bee4228a065c7441dfc3c572d30a74ae9c68a9a4c10e2bbfc8e7d2407f661d2b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "70affbb802d91091065599efae8a31a9783957fe1260e087971b52ea1ad4dd85"
+metafile = true
+
+[[files]]
+file = "mods/item-scroller.pw.toml"
+hash = "82be0fd14d948fc1a039788ea2203ffd63f3f4fe2d7e8e6dd789cff3e1c2448b"
+metafile = true
+
+[[files]]
+file = "mods/litematica.pw.toml"
+hash = "0dcb0a5c8ac982a74eefa9e427b6dd49dad518d687feeaf9cf99b68cc8abec1b"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/locator-heads.pw.toml"
+hash = "3bb05d48a528a42b559644d68363a8f691324f277d64a5670180adfc6625d463"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "be7c7734049b82a942342c6e513cb828e9ffc61fcb3425ebea14229cb1fddd68"
+metafile = true
+
+[[files]]
+file = "mods/minihud.pw.toml"
+hash = "5722b5c23941b0e622d1e7bd914270417eaec909d4579e0c54ef0f3665aceff5"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "9ce5ae3c326ff9f13b09cf0d2903dad7af302be2be3764594037a0b1a512b1ec"
+metafile = true
+
+[[files]]
+file = "mods/servux.pw.toml"
+hash = "619688fdc417ac58f3c69415510a2060549442485fd50c874e01777d5f06f1c1"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "f85f420b73367fc628df33aa37a81606ec5d1ce0d0d48b540b893bd77d1e903f"
+metafile = true
