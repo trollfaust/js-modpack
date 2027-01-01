@@ -35,36 +35,70 @@
 <div class="anleitung">
 <h2>Welchen Launcher hast du?</h2>
 <nav class="namen" aria-label="Launcher">
-<a class="name" href="#atlauncher">ATLauncher</a>
-<a class="name" href="#prism">Prism / MultiMC</a>
-<a class="name" href="#curseforge">CurseForge App</a>
-<a class="name" href="#modrinth">Modrinth App</a>
 <a class="name" href="#gdlauncher">GDLauncher</a>
+<a class="name" href="#prism">Prism Launcher</a>
+<a class="name" href="#atlauncher">ATLauncher</a>
+<a class="name" href="#modrinth">Modrinth App</a>
+<a class="name" href="#curseforge">CurseForge App</a>
 </nav>
-<p class="klein">Noch keinen davon? Nimm den <a href="https://atlauncher.com/downloads">ATLauncher</a>. Kennst du dich schon gut mit Mods aus, ist auch der <a href="https://prismlauncher.org/download/">Prism Launcher</a> eine gute Wahl. Der normale Minecraft Launcher kann keine Modpacks importieren.</p>
+<div class="kasten empfehlung">
+<h3>Noch keinen davon?</h3>
+<p><b><a href="https://gdlauncher.com/">GDLauncher</a></b> ist modern und einfach. Nimm den, wenn du einfach nur spielen willst.</p>
+<p><b><a href="https://prismlauncher.org/download/">Prism Launcher</a></b> sieht schlichter aus, kann aber mehr. Nimm den, wenn du dich mit Mods schon auskennst.</p>
+</div>
+<p class="klein">Der normale Minecraft Launcher kann keine Modpacks importieren.</p>
 
 <div class="warnung">
 <h2>Mods aus dem Modpack nicht im Launcher aktualisieren</h2>
 <p>Sie aktualisieren sich selbst und passen sonst nicht mehr zusammen. Mods, die du selbst dazulädst, aktualisierst du ganz normal im Launcher. <a href="../index.html#eigene">So geht es</a></p>
 </div>
 
-<section id="atlauncher">
-<h2>ATLauncher</h2>
-<p><a class="name laden" href="{{PRISM}}" download>Download für ATLauncher</a></p>
+<section id="gdlauncher">
+<h2>GDLauncher</h2>
+<p><a class="name laden" href="{{MODRINTH}}" download>Download für GDLauncher</a></p>
 <ol>
-<li><div>Öffne <b>Instances</b> und klick auf <b>Import</b>. Wähl die heruntergeladene ZIP aus.</div></li>
-<li><div>Starte die Instanz. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
+<li><div>Klick auf <b>Create New Instance</b> und dann auf <b>Import</b>.</div></li>
+<li><div>Wähl unter <b>Import from File</b> den Punkt <b>MRpack</b>, klick auf das ZIP-Symbol und wähl die heruntergeladene Datei aus.</div></li>
+<li><div>Kreuz <b>{{NAME}}</b> an und klick auf <b>Begin import</b>.</div></li>
+<li><div>Klick auf die Instanz und öffne <b>Settings</b>. Schalte <b>Pre-Launch Hook</b> ein und füg das hier ein:
+<span class="befehl"><code>cmd /c .\Modpack-Update.bat start</code><button class="name kopieren" type="button">Kopieren</button></span></div></li>
+<li><div>Klick auf <b>Play</b>. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
+</ol>
+<p class="klein">Updates kommen ab jetzt bei jedem Start von selbst. Der Befehl geht nur unter Windows. Auf Mac oder Linux nimmst du am besten Prism.</p>
+</section>
+
+<section id="prism">
+<h2>Prism Launcher</h2>
+<p><a class="name laden" href="{{PRISM}}" download>Download für Prism Launcher</a></p>
+<ol>
+<li><div>Klick auf <b>Instanz erstellen</b> und dann links auf <b>Importieren</b>.</div></li>
+<li><div>Klick auf <b>Durchsuchen</b> und wähl die heruntergeladene ZIP aus.</div></li>
+<li><div>Trag oben als Namen <b>{{NAME}}</b> ein und bestätige.</div></li>
+<li><div>Klick rechts auf <b>Starten</b>. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
 </ol>
 <p class="klein">Updates kommen ab jetzt bei jedem Start von selbst.</p>
 </section>
 
-<section id="prism">
-<h2>Prism Launcher / MultiMC</h2>
-<p><a class="name laden" href="{{PRISM}}" download>Download für Prism / MultiMC</a></p>
+<section id="atlauncher">
+<h2>ATLauncher</h2>
+<p><a class="name laden" href="{{PRISM}}" download>Download für ATLauncher</a></p>
 <ol>
-<li><div>Klick auf <b>Instanz hinzufügen</b> und dann auf <b>Importieren</b>. Wähl die heruntergeladene ZIP aus.</div></li>
-<li><div>Trag als Namen <b>{{NAME}}</b> ein und bestätige.</div></li>
-<li><div>Starte die Instanz. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
+<li><div>Öffne <b>Instances</b> und klick auf <b>Import</b>.</div></li>
+<li><div>Klick auf <b>Browse</b>, wähl die heruntergeladene ZIP aus und bestätige.</div></li>
+<li><div>Klick auf <b>Play</b>. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
+</ol>
+<p class="klein">Updates kommen ab jetzt bei jedem Start von selbst.</p>
+</section>
+
+<section id="modrinth">
+<h2>Modrinth App</h2>
+<p><a class="name laden" href="{{MODRINTH}}" download>Download für Modrinth App</a></p>
+<ol>
+<li><div>Klick auf <b>Neue Instanz</b> und dann auf <b>Ein Modpack hochladen</b>. Wähl die heruntergeladene Datei aus.</div></li>
+<li><div>Die App warnt vor einer unbekannten Datei, weil das Modpack nicht auf Modrinth steht. Klick auf <b>Trotzdem installieren</b>.</div></li>
+<li><div>Klick bei der Instanz auf das Zahnrad und öffne <b>Start-Hooks</b>. Klick auf <b>Anpassen</b> und füg bei <b>Vor dem Start</b> das hier ein:
+<span class="befehl"><code>{{STARTBEFEHL}}</code><button class="name kopieren" type="button">Kopieren</button></span></div></li>
+<li><div>Klick auf <b>Spielen</b>. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
 </ol>
 <p class="klein">Updates kommen ab jetzt bei jedem Start von selbst.</p>
 </section>
@@ -73,36 +107,13 @@
 <h2>CurseForge App</h2>
 <p><a class="name laden" href="{{CURSEFORGE}}" download>Download für CurseForge App</a></p>
 <ol>
-<li><div>Klick bei Minecraft auf <b>Create Custom Profile</b> und dann auf <b>Import</b>. Wähl die heruntergeladene ZIP aus.</div></li>
-<li><div>Öffne den Ordner des Profils: auf die drei Punkte klicken und <b>Open Folder</b> wählen.</div></li>
+<li><div>Klick auf <b>Importieren</b> und dann auf <b>Choose .zip file</b>. Wähl die heruntergeladene ZIP aus.</div></li>
+<li><div>Die App warnt vor zwei Dateien, weil sie nicht auf CurseForge stehen. Sie laden die Mods und halten sie aktuell. Setz den Haken und klick auf <b>All Files</b>, <b>nicht</b> auf den orangen Button.</div></li>
+<li><div>Klick auf das Modpack, dann auf die drei Punkte und auf <b>Ordner öffnen</b>.</div></li>
 <li><div>Starte dort <b>Modpack-Update.bat</b> mit einem Doppelklick. Kreuz die optionalen Mods an, die du haben willst.</div></li>
-<li><div>Starte das Profil in der CurseForge App.</div></li>
+<li><div>Starte das Modpack in der CurseForge App.</div></li>
 </ol>
-<div class="kasten"><b>Updates kommen hier nicht von selbst.</b> Beende Minecraft und starte Modpack-Update.bat noch einmal, am besten jeden Montag. Die Datei geht nur unter Windows.</div>
-</section>
-
-<section id="modrinth">
-<h2>Modrinth App</h2>
-<p><a class="name laden" href="{{MODRINTH}}" download>Download für Modrinth App</a></p>
-<ol>
-<li><div>Leg eine neue Instanz an und importiere dabei die heruntergeladene Datei. Starte sie noch nicht.</div></li>
-<li><div>Öffne die Einstellungen der Instanz und dort <b>Launch hooks</b>. Schalte eigene Hooks ein und füg bei <b>Pre-launch</b> das hier ein:
-<span class="befehl"><code>{{STARTBEFEHL}}</code><button class="name kopieren" type="button">Kopieren</button></span></div></li>
-<li><div>Starte die Instanz. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
-</ol>
-<p class="klein">Updates kommen ab jetzt bei jedem Start von selbst.</p>
-</section>
-
-<section id="gdlauncher">
-<h2>GDLauncher</h2>
-<p><a class="name laden" href="{{MODRINTH}}" download>Download für GDLauncher</a></p>
-<ol>
-<li><div>Leg eine neue Instanz an und importiere dabei die heruntergeladene Datei. Starte sie noch nicht.</div></li>
-<li><div>Öffne die Einstellungen der Instanz und füg bei <b>Pre-launch hook</b> das hier ein:
-<span class="befehl"><code>cmd /c .\Modpack-Update.bat start</code><button class="name kopieren" type="button">Kopieren</button></span></div></li>
-<li><div>Starte die Instanz. Beim ersten Mal erscheint ein Fenster: Kreuz die optionalen Mods an, die du haben willst.</div></li>
-</ol>
-<p class="klein">Updates kommen ab jetzt bei jedem Start von selbst. Der Befehl geht nur unter Windows.</p>
+<div class="kasten"><b>Updates kommen hier nicht von selbst.</b> Starte Modpack-Update.bat am besten jeden Montag noch einmal. Schließ vorher Minecraft und die CurseForge App. Die Datei geht nur unter Windows.</div>
 </section>
 </div>
 </main>
