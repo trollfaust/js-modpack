@@ -11,3 +11,8 @@ hash = "19fb4e4430943b5cd2dc8d79409ceba74b129dab2a371ab9ae119584440c8b1a9c43f8ee
 [update.modrinth]
 mod-id = "PFwYNrHb"
 version = "WPVoBNp3"
+
+[option]
+optional = true
+default = false
+description = "Armor Stands über ein Menü bearbeiten"

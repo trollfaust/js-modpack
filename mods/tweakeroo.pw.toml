@@ -15,4 +15,4 @@ version = "6ZYCvYJV"
 [option]
 optional = true
 default = false
-description = "Viele kleine Helfer für Bauen und Steuerung"
+description = "Free-Cam, in Shulkerboxen im Inventar sehen und ähnliche kleine Helfer"

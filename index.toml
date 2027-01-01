@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/armor-poser.pw.toml"
-hash = "fc0a582e494968a7189faed7a951e453d4f0038227891c62a666eadd032b746f"
+hash = "3cb4c7ee14855da41595fee1c83294d3165b2dd7126aa99fb8c4d33db138e5a3"
 metafile = true
 
 [[files]]
@@ -67,12 +67,12 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+hash = "2a2bd9495db23380be540cbbcd3b05346b4f65c169f08bdaad8af8f4d6077d1e"
 metafile = true
 
 [[files]]
 file = "mods/locator-heads.pw.toml"
-hash = "3bb05d48a528a42b559644d68363a8f691324f277d64a5670180adfc6625d463"
+hash = "b96df891957f3cd2d19f20dfdf1e2991cd3451915a3db0f9782fdc7f3791cb12"
 metafile = true
 
 [[files]]
@@ -117,5 +117,5 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "f85f420b73367fc628df33aa37a81606ec5d1ce0d0d48b540b893bd77d1e903f"
+hash = "400181fe8f193d3ca89dcdcbb7db31de48ce24e6e55ea1388bbaa5ef5066b816"
 metafile = true
