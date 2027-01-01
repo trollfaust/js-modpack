@@ -1,0 +1,80 @@
+# Sucht neue Versionen der Mods und öffnet dafür einen Pull Request vom Branch updates.
+# Der Branch gehört dem Workflow und wird bei jedem Lauf überschrieben, dort nichts von Hand ändern
+name: Updates suchen
+
+on:
+  # Samstags, damit bis Sonntagabend Zeit zum Testen ist.
+  # Die Uhrzeit ist UTC, bei uns also 4:07 im Winter und 5:07 im Sommer
+  schedule:
+    - cron: "7 3 * * 6"
+  # Knopf „Run workflow“ auf GitHub
+  workflow_dispatch:
+  # Nach einem Merge, aber nur, wenn gerade ein Pull Request mit Updates offen ist (siehe unten)
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: updates
+
+jobs:
+  updates:
+    name: Updates suchen
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Offenen Pull Request suchen
+        id: offen
+        run: |
+          nummer=$(gh pr list --head updates --base main --state open --json number --jq '.[0].number // empty')
+          echo "nummer=$nummer" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ -z "$nummer" ]; then
+            echo "Kein Pull Request mit Updates offen, es gibt nichts zu tun."
+          else
+            echo "suchen=ja" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.offen.outputs.suchen
+        with:
+          ref: main
+
+      - name: packwiz installieren
+        if: steps.offen.outputs.suchen
+        run: go install github.com/packwiz/packwiz@170b22d785959dda5876b54b7f16e1b807a57fb6
+
+      - name: Updates suchen und eintragen
+        if: steps.offen.outputs.suchen
+        run: python3 .github/updates.py "$(go env GOPATH)/bin/packwiz" "$RUNNER_TEMP/text.md"
+
+      - name: Pull Request öffnen oder aktualisieren
+        if: steps.offen.outputs.suchen
+        env:
+          NUMMER: ${{ steps.offen.outputs.nummer }}
+        run: |
+          if [ ! -f "$RUNNER_TEMP/text.md" ]; then
+            if [ -n "$NUMMER" ]; then
+              gh pr close "$NUMMER" --comment "Es gibt keine offenen Updates mehr."
+            fi
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pack.toml index.toml mods
+          git commit -m "Mods: Updates"
+          git push --force origin HEAD:refs/heads/updates
+
+          titel="Mod-Updates vom $(TZ=Europe/Berlin date +%d.%m.%Y)"
+          if [ -n "$NUMMER" ]; then
+            gh api --silent -X PATCH "repos/$GH_REPO/pulls/$NUMMER" -f title="$titel" -F body=@"$RUNNER_TEMP/text.md"
+          else
+            gh pr create --head updates --base main --title "$titel" --body-file "$RUNNER_TEMP/text.md"
+          fi
+          cat "$RUNNER_TEMP/text.md" >> "$GITHUB_STEP_SUMMARY"
