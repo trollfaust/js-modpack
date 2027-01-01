@@ -96,6 +96,11 @@ hash = "9ce5ae3c326ff9f13b09cf0d2903dad7af302be2be3764594037a0b1a512b1ec"
 metafile = true
 
 [[files]]
+file = "mods/server-resource-pack-checker.pw.toml"
+hash = "54743a13465a605d90290da3f7a99f1464f3bb3b73b4079549ca58027bb24fba"
+metafile = true
+
+[[files]]
 file = "mods/servux.pw.toml"
 hash = "619688fdc417ac58f3c69415510a2060549442485fd50c874e01777d5f06f1c1"
 metafile = true
