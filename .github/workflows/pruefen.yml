@@ -1,5 +1,5 @@
 # Läuft bei jedem Push auf dev:
-# 1. Prüft Prüfsummen, Versionen und Bibliotheken der Mods
+# 1. Prüft Prüfsummen, Versionen und Bibliotheken der Mods und baut Startpakete und Webseite zur Probe
 # 2. Öffnet einen Pull Request nach main, falls es noch keinen gibt
 name: Prüfen und Pull Request
 
@@ -18,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python3 .github/pruefen.py
+      # Nur zur Probe, damit Fehler vor dem Veröffentlichen auffallen
+      - run: python3 .github/startpakete.py _site
 
   pull-request:
     name: Pull Request öffnen

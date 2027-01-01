@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Modpack – Just Survival</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="schrift-titel.css">
+<link rel="stylesheet" href="schrift-text.css">
+<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="modpack.css">
+<script src="thema.js"></script>
+</head>
+<body>
+<header class="kopf">
+<div class="breite">
+<div class="leiste">
+<a class="marke" href="index.html"><img src="logo.svg" alt="">Just Survival</a>
+<nav class="menue" aria-label="Seiten">
+<a href="index.html" aria-current="page">Modpack</a>
+<a href="download/index.html">Download</a>
+<a href="https://trollfaust.github.io/js-resourcepack/">Resourcepack</a>
+</nav>
+<button class="schalter" type="button" hidden></button>
+</div>
+<div class="titel">
+<h1>Modpack</h1>
+<p>Für Minecraft {{MINECRAFT}} mit Fabric</p>
+</div>
+</div>
+</header>
+<main class="breite">
+<div class="anleitung">
+<p>Das Modpack bringt alles mit, was auf Just Survival praktisch ist: mehr FPS, Voice Chat und ein paar Helfer zum Ankreuzen. Die Mods passen immer zum Server, und neue Versionen kommen von selbst.</p>
+<p class="absatz">Es ist freiwillig. Du kannst dir auch selbst Mods zusammenstellen oder ganz ohne spielen.</p>
+<p class="absatz"><a class="name laden" href="download/index.html">Modpack installieren</a></p>
+
+</div>
+
+<section class="abschnitt" id="mods">
+<h2>Welche Mods sind drin?</h2>
+<div class="gruppen">
+<div class="kasten">
+<h3>Immer dabei</h3>
+<p>Kommen automatisch mit.</p>
+<dl class="mods">
+{{FESTE_MODS}}
+<div><dt>Bibliotheken</dt><dd>Brauchen andere Mods: {{BIBLIOTHEKEN}}</dd></div>
+</dl>
+</div>
+<div class="kasten">
+<h3>Optional</h3>
+<p>Suchst du dir beim ersten Start aus.</p>
+<dl class="mods">
+{{OPTIONALE_MODS}}
+</dl>
+</div>
+</div>
+</section>
+
+<section class="abschnitt" id="eigene">
+<h2>Eigene Mods</h2>
+<p class="einleitung">Weitere Mods lädst und aktualisierst du ganz normal über deinen Launcher. Bei Updates vom Modpack bleiben sie erhalten. <b>Die Mods aus dem Modpack lässt du beim Aktualisieren aus</b>, das machen sie selbst.</p>
+<dl class="wissen">
+<div>
+<dt>ATLauncher</dt>
+<dd>Neue Mods holst du bei der Instanz über <b>Add Mods</b>. Zum Aktualisieren öffnest du <b>Edit Mods</b>, kreuzt nur deine eigenen Mods an und klickst auf <b>Check For Updates</b>.</dd>
+</div>
+<div>
+<dt>Prism / MultiMC</dt>
+<dd>Neue Mods holst du beim Bearbeiten der Instanz unter <b>Mods</b> über <b>Download</b>. Nach <b>Check for Updates</b> fragt Prism, woher die Mods aus dem Modpack kommen. Klick dort auf <b>Skip all</b>, dann werden nur deine eigenen aktualisiert.
+<p>In MultiMC legst du Mods von Hand in den Ordner <b>mods</b>.</p></dd>
+</div>
+<div>
+<dt>CurseForge App</dt>
+<dd>Neue Mods holst du im Profil über <b>Add More Content</b>. Fehlt der Button, schalte in den <b>Profile Options</b> zuerst <b>Allow content management for this profile</b> ein. Aktualisiere deine Mods einzeln, nicht alle auf einmal.</dd>
+</div>
+<div>
+<dt>Modrinth App</dt>
+<dd>Neue Mods holst du bei der Instanz unter <b>Content</b>. Nach <b>Update all</b> kannst du auswählen, was aktualisiert wird. Lass dort nur deine eigenen Mods angekreuzt.</dd>
+</div>
+<div>
+<dt>GDLauncher</dt>
+<dd>Neue Mods holst du bei der Instanz unter <b>Mods</b>. Wähl zum Aktualisieren nur deine eigenen Mods aus, nicht alle auf einmal.</dd>
+</div>
+</dl>
+</section>
+
+<section class="abschnitt" id="wissen">
+<h2>Gut zu wissen</h2>
+<dl class="wissen">
+<div>
+<dt>Updates</dt>
+<dd>Gibt es meistens in der Nacht auf Montag. Starte Minecraft montags einmal neu, dann passt alles zum Server.
+<p>In der CurseForge App startest du vorher <b>Modpack-Update.bat</b>.</p></dd>
+</div>
+<div>
+<dt>Auswahl ändern</dt>
+<dd>Beim Start wartet ein kleines Fenster {{WARTEZEIT}} Sekunden. Klick dort auf den Button für die optionalen Mods.</dd>
+</div>
+<div>
+<dt>Mods entfernen</dt>
+<dd>Optionale Mods wählst du einfach ab. Die festen kommen nach dem Löschen beim nächsten Update wieder.</dd>
+</div>
+</dl>
+</section>
+</main>
+</body>
+</html>
