@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
-hash = "bee4228a065c7441dfc3c572d30a74ae9c68a9a4c10e2bbfc8e7d2407f661d2b"
+hash = "5893ef786390f47cee6c54176caa7baf2f7c1ab3554412c2fca4a2a7875ecaaf"
 metafile = true
 
 [[files]]
@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
 metafile = true
 
 [[files]]
